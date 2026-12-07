@@ -1,0 +1,3 @@
+- Held a weekly meeting for about 30 families [S2]
+- Increased parent satisfaction by 40%
+- Led a team of 12 [S9]
