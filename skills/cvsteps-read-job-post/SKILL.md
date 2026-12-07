@@ -1,5 +1,5 @@
 ---
-name: read-job-post
+name: cvsteps-read-job-post
 description: Split a job post into must-haves, nice-to-haves, hard knock-outs and open questions, and flag vague or risky wording. Use before deciding whether and how to apply.
 license: MIT
 metadata:

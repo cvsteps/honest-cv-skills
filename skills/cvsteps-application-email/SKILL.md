@@ -1,5 +1,5 @@
 ---
-name: application-email-in-your-voice
+name: cvsteps-application-email
 description: Write a short application email that sounds like the person, uses only facts from their CV, and has no flattery or promises. Use after the CV is ready and the person will send the email themselves.
 license: MIT
 metadata:

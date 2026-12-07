@@ -8,10 +8,10 @@ Changing careers is hard enough without a CV full of claims you can't stand behi
 
 | Skill | What it does |
 |---|---|
-| [honest-cv-from-your-words](skills/honest-cv-from-your-words/SKILL.md) | Interview, then a CV where each bullet carries a source tag like `[S3]`; a MISSING list for facts you haven't given |
-| [tailor-cv-to-job-post](skills/tailor-cv-to-job-post/SKILL.md) | Reorder and reword true lines for one post; evidence table; real gaps stay gaps |
-| [application-email-in-your-voice](skills/application-email-in-your-voice/SKILL.md) | Under 120 words, sounds like you, no flattery or promises; you send it |
-| [read-job-post](skills/read-job-post/SKILL.md) | Must-haves, nice-to-haves, knock-outs and questions to ask |
+| [cvsteps-honest-cv](skills/cvsteps-honest-cv/SKILL.md) | Interview, then a CV where each bullet carries a source tag like `[S3]`; a MISSING list for facts you haven't given |
+| [cvsteps-tailor-cv](skills/cvsteps-tailor-cv/SKILL.md) | Reorder and reword true lines for one post; evidence table; real gaps stay gaps |
+| [cvsteps-application-email](skills/cvsteps-application-email/SKILL.md) | Under 120 words, sounds like you, no flattery or promises; you send it |
+| [cvsteps-read-job-post](skills/cvsteps-read-job-post/SKILL.md) | Must-haves, nice-to-haves, knock-outs and questions to ask |
 
 ## Install
 

@@ -1,5 +1,5 @@
 ---
-name: tailor-cv-to-job-post
+name: cvsteps-tailor-cv
 description: Adjust an existing true CV to one job post by reordering and rewording what is already there, never adding skills. Shows a requirement-by-evidence table and leaves real gaps as gaps. Use when someone applies to a specific role.
 license: MIT
 metadata:

@@ -1,5 +1,5 @@
 ---
-name: honest-cv-from-your-words
+name: cvsteps-honest-cv
 description: Write a CV only from what the person has said in this chat, tag every line with the statement it came from, and list missing facts instead of inventing them. Use when someone is changing careers or has no CV yet and wants one that is true.
 license: MIT
 metadata:
