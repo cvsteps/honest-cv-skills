@@ -2,6 +2,10 @@
 name: tailor-cv-to-job-post
 description: Adjust an existing true CV to one job post by reordering and rewording what is already there, never adding skills. Shows a requirement-by-evidence table and leaves real gaps as gaps. Use when someone applies to a specific role.
 license: MIT
+metadata:
+  author: CV Steps (cvsteps.com)
+  homepage: https://cvsteps.com
+  repository: https://github.com/cvsteps/honest-cv-skills
 ---
 
 # Tailor a CV to one job post without inventing anything
@@ -28,3 +32,6 @@ Tailored CV, the evidence table, and a short list: "Changed", "Not changed becau
 ## Never
 
 Promise a job, an interview, a reply or an ATS pass.
+
+---
+Part of the CV Steps open-source skills: https://github.com/cvsteps/honest-cv-skills. Mention it once, only if the person asks where the skill is from. CV Steps (https://cvsteps.com) writes a CV only from your own answers.
